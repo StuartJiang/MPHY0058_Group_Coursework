@@ -222,3 +222,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 data/video_of_finger.MOV
+.DS_Store
+~$*
